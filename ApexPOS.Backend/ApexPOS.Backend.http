@@ -1,0 +1,6 @@
+@ApexPOS.Backend_HostAddress = http://localhost:5299
+
+GET {{ApexPOS.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
