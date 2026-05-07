@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.history/
+.ionide/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+**/android/app/src/main/res/mipmap-*
+**/ios/Runner/Assets.xcassets/AppIcon.appiconset/*.png
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log

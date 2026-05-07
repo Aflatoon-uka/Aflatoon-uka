@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApexPOS.Backend/ApexPOS.Backend.csproj" />
+  <Project Path="ApexPOS.Desktop/ApexPOS.Desktop.csproj" />
+  <Project Path="ApexPOS.Shared/ApexPOS.Shared.csproj" />
+</Solution>
